@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title> MON CV</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="container">
+    <div class="left">
+        <img src="c:\Users\USER\Downloads\WhatsApp Image 2026-04-10 at 01.23.35.jpeg" alt="photo">
+        <h2> BENSAID ASSMAE</h2>
+        <p>Etudiante en informatique IAIL</p>
+
+        <h3>contact</h3>
+        <P>Email: assmabensaid3@gmail.com</P>
+        <P>tél :0608812723</P>
+
+        <h3>compétances</h3>
+        <ul>
+            <li>html</li>
+            <li>css</li>
+           
+            
+        </ul>
+    </div>
+    <div class="right">
+        <h2>profil</h2>
+        <p> Etudiante motivé , passoinné par  l'informatique et sirtous développement web</p>
+        <div class="right">
+        <h2>Profil</h2>
+        <p>Étudiant motivé, passionné par le développement web...</p>
+
+        <h2>Formation</h2>
+        <p> 2026-2027 : Université ibno zoher</p>
+
+        <h2>Expérience</h2>
+        <p>Stage au domaine informatique et ceéation d'un site web avec html et css</p>
+    </div>
+</div>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+.container {
+    display: flex;
+    width: 80%;
+    margin: 20px auto;
+    background: white;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.left {
+    width: 30%;
+    background: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.left img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
+
+.right {
+    width: 70%;
+    padding: 20px;
+}
+
+h2 {
+    margin-top: 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+
